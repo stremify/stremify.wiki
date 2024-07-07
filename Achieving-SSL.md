@@ -1,4 +1,3 @@
-# Achieving SSL
 > This information **only** applies for locally hosted instances.
 
 Stremify (when ran locally), by default does not use HTTPS to secure the connection *(because SSL certificates aren't issued for local IPs and local domains)*, this means that when you access Stremio Web, for example, the mixed content security policy in your browser will not allow Stremio Web to connect to your local server where the plugin is hosted as you will be trying to access insecure content from a secured site.
