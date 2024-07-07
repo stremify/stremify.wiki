@@ -1,0 +1,1 @@
+You are able to host Stremify remotely on any of the [zero-config providers that Nitro provides](https://nitro.unjs.io/deploy#zero-config-providers). This will cause some of the streams provided from the additional/foreign/IP-locked providers and embeds to not work due to the same-IP policies, however.
