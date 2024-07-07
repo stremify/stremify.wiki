@@ -20,5 +20,5 @@ After that is done extract it if needed and install [PimpMyStremio](https://gith
 
 Once that is done, you can run PimpMyStremio and the addon will automatically start and appear under the "Sideloaded" tab. From there you can configure the host URL of your Stremify instance, as well as install the plugin or get it's link.
 
-## Using a reverse proxy service :badge[v2.6, v2.7]
+## Using a reverse proxy service
 There are many reverse proxy services which will expose your instance and allow you to use it over a secured connection. We recommend [ngrok](https://ngrok.com), [Telebit](https://telebit.cloud) and [Cloudflare Tunnels](https://www.cloudflare.com/en-gb/products/tunnel/).
