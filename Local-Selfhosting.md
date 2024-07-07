@@ -7,9 +7,9 @@ You need to have [``node`` & ``npm``](https://nodejs.org/en/download) installed 
 
 Once you have installed them (if you didn't have them already), you need to download Stremify's source. This can be done by either running the following command in the terminal:
 ```sh
-git clone -b v2.7 https://github.com/stremify/stremify.git
+git clone https://github.com/stremify/stremify.git
 ```
-**or** by going to [Stremify's GitHub Repository](https://github.com/stremify/stremify) and manually downloading the source from there. (make sure to download v2.7)
+**or** by going to [Stremify's GitHub Repository](https://github.com/stremify/stremify) and manually downloading the source from there.
 
 ## Installing packages
 
