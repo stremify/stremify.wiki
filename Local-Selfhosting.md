@@ -1,4 +1,3 @@
-# Selfhosting Locally
 Selfhosting Stremify locally is by far the best method to set up Stremify as it allows you to make requests from your own IP, therefore IP locked embeds/providers will not give you trouble as long as you watch from your local network.
 
 ## Prerequisetes
@@ -15,15 +14,11 @@ git clone -b v2.7 https://github.com/stremify/stremify.git
 ## Installing packages
 
 Once you have Stremify's code you can run ``npm i`` to install the packages needed for Stremify to run.
-::alert{type="info"}
-**Pro tip:** You can switch the providers library from the package.json file to any fork of it as you wish. *(or you can stick with the one Stremify uses by default)*
-::
 
+> **Pro tip:** You can switch the providers library from the package.json file to any fork of it as you wish. *(or you can stick with the one Stremify uses by default)*
 
 ## Configuring Stremify
-::alert{type="info"}
-Refer to the configuration page.
-::
+Refer to the environmental variables page.
 
 ## Running Stremify
 Once you have configured Stremify you are now ready to run it by using the following command.
