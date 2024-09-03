@@ -34,7 +34,7 @@ Refer to the environmental variables page.
 ## Running Stremify
 Once you have configured Stremify you are now ready to run it by using the following command.
 ```sh
-pnpm run start
+pnpm run dev
 ```
 
 Stremify should now be running on ``:3000``, however will be running without an SSL certificate which means you likely will not be able to use it in browsers. For information about how to achieve SSL refer to the next pages.
